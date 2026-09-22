@@ -1604,6 +1604,72 @@ section[id] {
   }
 }
 
+.contact-buttons {
+  position: fixed;
+  z-index: 20;
+  right: 24px;
+  bottom: 28px;
+  display: grid;
+  gap: 12px;
+}
+
+.contact-button {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 8px 22px rgb(0 0 0 / 18%);
+  color: #fff;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.contact-button:hover,
+.contact-button:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgb(0 0 0 / 25%);
+}
+
+.contact-button:focus-visible {
+  outline: 3px solid #171717;
+  outline-offset: 3px;
+}
+
+.contact-button.messenger {
+  background: linear-gradient(135deg, #00b2ff, #006aff 55%, #a834ff);
+}
+
+.contact-button svg {
+  width: 30px;
+  height: 30px;
+  fill: currentColor;
+}
+
+.contact-button.zalo {
+  background: #0068ff;
+}
+
+.contact-button.zalo span {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+@media (max-width: 620px) {
+  .contact-buttons {
+    right: 14px;
+    bottom: 18px;
+    gap: 9px;
+  }
+
+  .contact-button {
+    width: 46px;
+    height: 46px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
