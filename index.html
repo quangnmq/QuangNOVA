@@ -24,8 +24,8 @@
     <header class="site-header">
         <div class="header-start">
             <details class="site-menu">
-                <summary aria-label="Mở menu điều hướng" title="Menu">
-                    <i class="bi bi-list" aria-hidden="true"></i>
+                <summary aria-label="Mở hoặc đóng menu điều hướng" title="Menu" role="button">
+                    <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
                 </summary>
                 <nav class="menu-dropdown" aria-label="Menu điều hướng">
                     <a href="san-pham-moi.html">Sản phẩm mới</a>
@@ -311,10 +311,21 @@
         });
 
         const header = document.querySelector('.site-header');
+        const siteMenu = document.querySelector('.site-menu');
+
+        document.addEventListener('click', (event) => {
+            if (!siteMenu.contains(event.target)) siteMenu.removeAttribute('open');
+        });
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                siteMenu.removeAttribute('open');
+                siteMenu.querySelector('summary').focus();
+            }
+        });
+
         const updateStickyHeader = () => {
             header.classList.toggle('is-scrolled', window.scrollY > 8);
         };
-
         updateStickyHeader();
         window.addEventListener('scroll', updateStickyHeader, { passive: true });
     </script>
