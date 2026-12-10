@@ -1,89 +1,82 @@
 (() => {
-    const storageKey = 'ketAnYenCart';
+    const storageKey = 'ket-an-yen-cart-v2';
     let memoryCart = {};
-    const products = {
-        'moonlight': {
-            name: 'Vòng tay Nguyệt Quang',
-            detail: 'Đá tự nhiên / Handmade',
-            price: 690000,
-            image: 'https://images.unsplash.com/photo-1744189178734-0f8dee037c59?auto=format&fit=crop&w=900&q=85',
-            alt: 'Vòng tay Nguyệt Quang kết từ hạt sáng màu'
-        },
-        'silver-line': {
-            name: 'Vòng tay Silver Line',
-            detail: 'Bạc 925 / 2 kích thước',
-            price: 1190000,
-            image: 'https://images.unsplash.com/photo-1581522723372-e1a239e7ed2d?auto=format&fit=crop&w=900&q=85',
-            alt: 'Vòng tay Silver Line bằng bạc trên nền sáng'
-        },
-        'lucky-clover': {
-            name: 'Vòng tay Lucky Clover',
-            detail: 'Charm men đen / Mạ vàng 18K',
-            price: 1490000,
-            image: 'https://images.unsplash.com/photo-1770907759900-04bffc7aaec9?auto=format&fit=crop&w=900&q=85',
-            alt: 'Vòng tay Lucky Clover với charm cỏ bốn lá đen'
-        },
-        'dragon-scale': {
-            name: 'Vòng tay Dragon Scale',
-            detail: 'Bạc cổ / Unisex',
-            price: 1890000,
-            image: 'https://images.unsplash.com/photo-1681091639096-a7b2eb1d4990?auto=format&fit=crop&w=900&q=85',
-            alt: 'Vòng tay Dragon Scale chạm khắc tinh xảo'
-        },
-        'thach-anh-trang': { name: 'Vòng tay Thạch Anh Trắng', detail: 'Thạch anh trắng tự nhiên / Trong sáng', price: 1290000, image: 'https://images.pexels.com/photos/9660452/pexels-photo-9660452.jpeg?auto=compress&cs=tinysrgb&w=900', alt: 'Vòng tay đá Thạch Anh Trắng' },
-        'thach-anh-hong': { name: 'Vòng tay Thạch Anh Hồng', detail: 'Thạch anh hồng / Dịu dàng', price: 1490000, image: 'https://images.pexels.com/photos/11352700/pexels-photo-11352700.jpeg?auto=compress&cs=tinysrgb&w=900', alt: 'Vòng tay đá Thạch Anh Hồng' },
-        'thach-anh-tim': { name: 'Vòng tay Thạch Anh Tím', detail: 'Amethyst tự nhiên / Sắc tím sâu', price: 1690000, image: 'https://images.pexels.com/photos/11126194/pexels-photo-11126194.jpeg?auto=compress&cs=tinysrgb&w=900', alt: 'Vòng tay đá Thạch Anh Tím' },
-        'ngoc-bich': { name: 'Vòng tay Ngọc Bích', detail: 'Ngọc bích thiên nhiên / Xanh thanh nhã', price: 2490000, image: 'https://images.pexels.com/photos/10973403/pexels-photo-10973403.jpeg?auto=compress&cs=tinysrgb&w=900', alt: 'Vòng tay đá Ngọc Bích' },
-        'ma-nao-do': { name: 'Vòng tay Mã Não Đỏ', detail: 'Mã não nguyên khối / Đỏ trầm ấm', price: 1390000, image: 'https://images.pexels.com/photos/6850295/pexels-photo-6850295.jpeg?auto=compress&cs=tinysrgb&w=900', alt: 'Vòng tay đá Mã Não Đỏ' },
-        'mat-ho': { name: 'Vòng tay Mắt Hổ Vàng Nâu', detail: 'Mắt hổ tự nhiên / Vân ánh kim', price: 1590000, image: 'https://images.pexels.com/photos/11335154/pexels-photo-11335154.jpeg?auto=compress&cs=tinysrgb&w=900', alt: 'Vòng tay đá Mắt Hổ Vàng Nâu' },
-        'lapis-lazuli': { name: 'Vòng tay Lapis Lazuli', detail: 'Lapis lazuli / Xanh lam điểm vàng', price: 2190000, image: 'https://images.pexels.com/photos/10835528/pexels-photo-10835528.jpeg?auto=compress&cs=tinysrgb&w=900', alt: 'Vòng tay đá Lapis Lazuli' },
-        'obsidian-den': { name: 'Vòng tay Obsidian Đen', detail: 'Obsidian tự nhiên / Đen bóng', price: 1290000, image: 'https://images.pexels.com/photos/6850295/pexels-photo-6850295.jpeg?auto=compress&cs=tinysrgb&w=900', alt: 'Vòng tay đá Obsidian Đen' },
-        'aquamarine': { name: 'Vòng tay Aquamarine', detail: 'Aquamarine / Xanh biển trong mát', price: 2890000, image: 'https://images.pexels.com/photos/11126194/pexels-photo-11126194.jpeg?auto=compress&cs=tinysrgb&w=900', alt: 'Vòng tay đá Aquamarine' },
-        'tourmaline-xanh': { name: 'Vòng tay Tourmaline Xanh', detail: 'Tourmaline tự nhiên / Xanh lục tuyển chọn', price: 3290000, image: 'https://images.pexels.com/photos/10973403/pexels-photo-10973403.jpeg?auto=compress&cs=tinysrgb&w=900', alt: 'Vòng tay đá Tourmaline Xanh' }
+    const currentPrices = {
+        'nhan-doi-vuong-mien': 1250000,
+        'nhan-bac-dinh-da': 2200000,
+        'cap-nhan-hoa-tiet': 1600000,
+        'nhan-bac-cham-khac': 1750000,
+        'bong-tai-hoa-ngoc-trai': 1350000,
+        'bong-tai-hoa-bac-dang-tha': 1250000,
+        'bong-tai-no-bac': 1100000,
+        'bong-tai-hoa-tuyet-dinh-da': 1800000
+    };
+
+    const applyCurrentPrices = (cart) => {
+        Object.entries(currentPrices).forEach(([id, price]) => {
+            if (cart[id]) cart[id].price = price;
+        });
+        return cart;
     };
 
     const readCart = () => {
-        try {
-            const storedCart = localStorage.getItem(storageKey);
-            if (storedCart) return JSON.parse(storedCart);
-        } catch { /* Try session storage when local storage is unavailable. */ }
-
-        try {
-            const storedCart = sessionStorage.getItem(storageKey);
-            if (storedCart) return JSON.parse(storedCart);
-        } catch { /* Use the in-memory cart for this page session. */ }
-
+        for (const storageName of ['localStorage', 'sessionStorage']) {
+            try {
+                const storage = window[storageName];
+                const saved = storage.getItem(storageKey);
+                if (!saved) continue;
+                const parsed = JSON.parse(saved);
+                if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) return applyCurrentPrices(parsed);
+            } catch {
+                // Try the next available storage, then keep the cart in memory.
+            }
+        }
         return memoryCart;
     };
 
-    const isCart = (cart) => {
-        return cart && typeof cart === 'object' && !Array.isArray(cart);
-    };
-
-    const readValidatedCart = () => {
-        const cart = readCart();
-        return isCart(cart) ? cart : {};
-    };
-
-    const writeCart = (cart) => {
+    const saveCart = (cart) => {
         memoryCart = cart;
         try {
-            localStorage.setItem(storageKey, JSON.stringify(cart));
+            window.localStorage.setItem(storageKey, JSON.stringify(cart));
         } catch {
             try {
-                sessionStorage.setItem(storageKey, JSON.stringify(cart));
+                window.sessionStorage.setItem(storageKey, JSON.stringify(cart));
             } catch {
-                // Keep the cart available for the current page session.
+                // The cart remains available for this page session.
             }
         }
         render();
     };
 
-    const formatPrice = (price) => `${price.toLocaleString('vi-VN')}đ`;
+    const formatPrice = (price) => `${Number(price).toLocaleString('vi-VN')}đ`;
+
+    const readProduct = (button) => {
+        const card = button.closest('.product-card');
+        if (!card) return null;
+
+        const priceText = card.querySelector('.price')?.textContent || '';
+        const digits = priceText.replace(/\D/g, '');
+        const price = digits ? Number(digits) : null;
+        const image = card.querySelector('.product-image img');
+        const name = card.querySelector('.product-info h3')?.textContent.trim();
+        if (!name || !image || (!digits && !/liên hệ/i.test(priceText))) return null;
+        if (price !== null && (!Number.isFinite(price) || price <= 0)) return null;
+
+        return {
+            id: button.dataset.addToCart,
+            name,
+            detail: card.querySelector('.product-info p')?.textContent.trim() || '',
+            price,
+            image: image.getAttribute('src'),
+            alt: image.alt || name
+        };
+    };
 
     const render = () => {
-        const cart = readValidatedCart();
-        const count = Object.values(cart).reduce((sum, quantity) => sum + quantity, 0);
+        const cart = readCart();
+        const entries = Object.values(cart).filter((item) => item && item.quantity > 0);
+        const count = entries.reduce((sum, item) => sum + item.quantity, 0);
+
         document.querySelectorAll('[data-cart-count]').forEach((badge) => {
             badge.textContent = count;
             badge.closest('a')?.setAttribute('aria-label', `Giỏ hàng có ${count} sản phẩm`);
@@ -92,72 +85,139 @@
         const list = document.querySelector('[data-cart-items]');
         if (!list) return;
 
-        const entries = Object.entries(cart).filter(([id, quantity]) => products[id] && quantity > 0);
         const empty = document.querySelector('[data-cart-empty]');
         const layout = document.querySelector('[data-cart-layout]');
         const checkoutNote = document.querySelector('[data-cart-checkout-note]');
         const subtotalElement = document.querySelector('[data-cart-subtotal]');
         const totalElement = document.querySelector('[data-cart-total]');
-        list.replaceChildren();
+        const checkoutLink = document.querySelector('[data-checkout]');
         let subtotal = 0;
+        const hasUnpricedItems = entries.some((item) => item.price === null);
+        list.replaceChildren();
 
-        entries.forEach(([id, quantity]) => {
-            const product = products[id];
-            const lineTotal = product.price * quantity;
-            subtotal += lineTotal;
+        entries.forEach((product) => {
+            const lineTotal = product.price === null ? null : product.price * product.quantity;
+            if (lineTotal !== null) subtotal += lineTotal;
+
             const item = document.createElement('article');
             item.className = 'cart-item';
-            item.innerHTML = `
-                <img src="${product.image}" alt="${product.alt}">
-                <div class="cart-item-info">
-                    <h2>${product.name}</h2>
-                    <p>${product.detail}</p>
-                    <strong>${formatPrice(product.price)}</strong>
-                </div>
-                <div class="cart-item-controls" aria-label="Số lượng ${product.name}">
-                    <button type="button" data-quantity="-1" data-id="${id}" aria-label="Giảm số lượng">−</button>
-                    <span>${quantity}</span>
-                    <button type="button" data-quantity="1" data-id="${id}" aria-label="Tăng số lượng">+</button>
-                </div>
-                <strong class="cart-line-total">${formatPrice(lineTotal)}</strong>
-                <button class="cart-remove" type="button" data-remove="${id}" aria-label="Xóa ${product.name}"><i class="bi bi-trash3" aria-hidden="true"></i></button>`;
+
+            const image = document.createElement('img');
+            image.src = product.image;
+            image.alt = product.alt;
+
+            const info = document.createElement('div');
+            info.className = 'cart-item-info';
+            const name = document.createElement('h2');
+            name.textContent = product.name;
+            const detail = document.createElement('p');
+            detail.textContent = product.detail;
+            const price = document.createElement('strong');
+            price.textContent = product.price === null ? 'Giá liên hệ' : formatPrice(product.price);
+            info.append(name, detail, price);
+
+            const controls = document.createElement('div');
+            controls.className = 'cart-item-controls';
+            controls.setAttribute('aria-label', `Số lượng ${product.name}`);
+            const minus = document.createElement('button');
+            minus.type = 'button';
+            minus.dataset.quantity = '-1';
+            minus.dataset.id = product.id;
+            minus.setAttribute('aria-label', `Giảm số lượng ${product.name}`);
+            minus.textContent = '−';
+            const quantity = document.createElement('span');
+            quantity.textContent = product.quantity;
+            const plus = document.createElement('button');
+            plus.type = 'button';
+            plus.dataset.quantity = '1';
+            plus.dataset.id = product.id;
+            plus.setAttribute('aria-label', `Tăng số lượng ${product.name}`);
+            plus.textContent = '+';
+            controls.append(minus, quantity, plus);
+
+            const line = document.createElement('strong');
+            line.className = 'cart-line-total';
+            line.textContent = lineTotal === null ? 'Chờ xác nhận giá' : formatPrice(lineTotal);
+
+            const remove = document.createElement('button');
+            remove.type = 'button';
+            remove.className = 'cart-remove';
+            remove.dataset.remove = product.id;
+            remove.setAttribute('aria-label', `Xóa ${product.name} khỏi giỏ hàng`);
+            remove.innerHTML = '<i class="bi bi-trash3" aria-hidden="true"></i>';
+
+            item.append(image, info, controls, line, remove);
             list.append(item);
         });
 
         if (empty) empty.hidden = entries.length > 0;
         if (layout) layout.hidden = entries.length === 0;
         if (checkoutNote) checkoutNote.hidden = entries.length === 0;
-        if (subtotalElement) subtotalElement.textContent = formatPrice(subtotal);
-        if (totalElement) totalElement.textContent = formatPrice(subtotal);
+        const subtotalText = hasUnpricedItems
+            ? (subtotal ? `${formatPrice(subtotal)}*` : 'Chờ xác nhận giá')
+            : formatPrice(subtotal);
+        if (subtotalElement) subtotalElement.textContent = subtotalText;
+        if (totalElement) totalElement.textContent = subtotalText;
+        const priceNote = document.querySelector('[data-cart-price-note]');
+        if (priceNote) priceNote.hidden = !hasUnpricedItems;
+
+        if (checkoutLink) {
+            const orderLines = entries.map((item) => {
+                const total = item.price === null ? 'giá chờ xác nhận' : formatPrice(item.price * item.quantity);
+                return `${item.name} x ${item.quantity}: ${total}`;
+            });
+            const subtotalLabel = hasUnpricedItems ? 'Tạm tính các sản phẩm đã có giá' : 'Tạm tính';
+            const subtotalValue = hasUnpricedItems && subtotal === 0 ? 'Chờ xác nhận giá' : formatPrice(subtotal);
+            const body = `${orderLines.join('\n')}\n\n${subtotalLabel}: ${subtotalValue}\nVui lòng xác nhận phí giao hàng và cách thanh toán.`;
+            checkoutLink.href = `mailto:ketanyen@gmail.com?subject=${encodeURIComponent('Đặt hàng Kết An Yên')}&body=${encodeURIComponent(body)}`;
+        }
     };
 
     document.addEventListener('click', (event) => {
         const addButton = event.target.closest('[data-add-to-cart]');
         const quantityButton = event.target.closest('[data-quantity]');
         const removeButton = event.target.closest('[data-remove]');
-        const cart = readValidatedCart();
+        const cart = readCart();
 
         if (addButton) {
-            const id = addButton.dataset.addToCart;
-            if (!products[id]) {
-                console.error(`Unknown product ID: ${id}`);
-                return;
-            }
-            cart[id] = (cart[id] || 0) + 1;
-            writeCart(cart);
-            const previous = addButton.innerHTML;
-            addButton.innerHTML = 'Đã thêm <i class="bi bi-check2" aria-hidden="true"></i>';
-            window.setTimeout(() => { addButton.innerHTML = previous; }, 1200);
+            const product = readProduct(addButton);
+            if (!product) return;
+            const existing = cart[product.id];
+            cart[product.id] = { ...product, quantity: (existing?.quantity || 0) + 1 };
+            saveCart(cart);
+
+            const originalContent = addButton.innerHTML;
+            addButton.textContent = 'Đã thêm vào giỏ';
+            window.setTimeout(() => { addButton.innerHTML = originalContent; }, 1100);
         } else if (quantityButton) {
             const id = quantityButton.dataset.id;
-            cart[id] = (cart[id] || 0) + Number(quantityButton.dataset.quantity);
-            if (cart[id] <= 0) delete cart[id];
-            writeCart(cart);
+            if (!cart[id]) return;
+            cart[id].quantity += Number(quantityButton.dataset.quantity);
+            if (cart[id].quantity <= 0) delete cart[id];
+            saveCart(cart);
         } else if (removeButton) {
             delete cart[removeButton.dataset.remove];
-            writeCart(cart);
+            saveCart(cart);
         }
     });
+
+    const selectCategoryFromHash = () => {
+        const target = document.getElementById(window.location.hash.slice(1));
+        if (!target?.matches('input[name="featured-category"]')) return;
+        target.checked = true;
+        document.getElementById('products')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+
+    document.querySelectorAll('.menu-dropdown a').forEach((link) => {
+        link.addEventListener('click', () => {
+            const menu = link.closest('.site-menu');
+            menu?.querySelectorAll('details[open]').forEach((details) => details.removeAttribute('open'));
+            menu?.removeAttribute('open');
+        });
+    });
+
+    window.addEventListener('hashchange', selectCategoryFromHash);
+    selectCategoryFromHash();
 
     window.addEventListener('storage', render);
     render();

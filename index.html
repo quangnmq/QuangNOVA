@@ -15,9 +15,9 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="top">
     <div class="announcement">
-        <p>Miễn phí giao hàng cho đơn từ 80.000đ</p>
+        <p>Miễn phí giao hàng cho đơn từ 800.000đ</p>
         <a href="#products">Mua ngay <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
     </div>
 
@@ -28,26 +28,37 @@
                     <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
                 </summary>
                 <nav class="menu-dropdown" aria-label="Menu điều hướng">
+                    <a href="#collection">Về chúng tôi</a>
+                    <details class="menu-submenu">
+                        <summary>Bộ sưu tập <i class="bi bi-chevron-down" aria-hidden="true"></i></summary>
+                        <div class="menu-submenu-links">
+                            <a href="san-pham-moi.html#products">Vòng tay</a>
+                            <a href="vong-tay-bac.html">Vòng tay bạc</a>
+                            <a href="index.html#featured-rings">Nhẫn</a>
+                            <a href="index.html#featured-earrings">Bông tai</a>
+                            <a href="index.html#featured-necklaces">Vòng cổ</a>
+                            <a href="san-pham-moi.html#products">Vòng phong thủy</a>
+                        </div>
+                    </details>
                     <a href="san-pham-moi.html">Sản phẩm mới</a>
-                    <a href="#categories">Danh mục</a>
-                    <a href="#products">Sản phẩm nổi bật</a>
-                    <a href="#collection">Bộ sưu tập</a>
-                    <a href="#newsletter">Đăng ký nhận tin</a>
+                    <a href="#journal">Blog</a>
+                    <a href="#return-policy">Chính sách đổi trả</a>
                 </nav>
             </details>
         </div>
         <a class="brand" href="#" aria-label="Ket An Yen - Home"><img src="./images/logo.png" alt="Ket An Yen"></a>
 
         <nav class="main-nav" aria-label="Điều hướng chính">
+            <a href="#collection">Về chúng tôi</a>
+            <a href="#products">Bộ sưu tập</a>
             <a href="san-pham-moi.html">Sản phẩm mới</a>
-            <a href="#products">Vòng tay vàng</a>
-            <a href="#products">Vòng tay bạc</a>
-            <a href="#collection">Bộ sưu tập</a>
+            <a href="#journal">Blog</a>
+            <a href="#return-policy">Chính sách đổi trả</a>
         </nav>
 
         <div class="header-actions">
-            <a href="#search" aria-label="Tìm kiếm" title="Tìm kiếm"><i class="bi bi-search" aria-hidden="true"></i></a>
-            <a href="#account" aria-label="Tài khoản" title="Tài khoản"><i class="bi bi-person"
+            <a href="#products" aria-label="Xem sản phẩm" title="Xem sản phẩm"><i class="bi bi-search" aria-hidden="true"></i></a>
+            <a href="mailto:ketanyen@gmail.com" aria-label="Liên hệ Kết An Yên" title="Liên hệ Kết An Yên"><i class="bi bi-person"
                     aria-hidden="true"></i></a>
             <a href="cart.html" aria-label="Giỏ hàng" title="Giỏ hàng" class="cart-link">
                 <i class="bi bi-bag" aria-hidden="true"></i><span data-cart-count>0</span>
@@ -57,15 +68,13 @@
 
     <main>
         <section class="hero" id="new" aria-labelledby="hero-title">
-            <img src="./images/Ảnh trang chủ/Ảnh nền .jpg"
-                alt="Vòng tay vàng NOVA trên cổ tay người mẫu">
+            <img src="./images/Ảnh trang chủ/nu deo vong.jpg"
+                alt="Người mẫu đeo vòng tay bạc">
             <div class="hero-overlay"></div>
             <div class="hero-content">
-                <p class="eyebrow">New collection · 2026</p>
-                <h1 id="hero-title">Media <br>company vòng tay phong thủy</h1>
-                <p>Vòng tay được hoàn thiện thủ công, để mỗi ngày đều mang một dấu ấn của riêng bạn.</p>
-                <a class="button button-light" href="#products">Khám phá bộ sưu tập <i class="bi bi-arrow-up-right"
-                        aria-hidden="true"></i></a>
+                <h1 id="hero-title">Kết An Yên – Chạm nét<br class="hero-title-break"> duyên tỏa phong cách</h1>
+                <p>Khám phá những món trang sức thủ công được thiết kế bằng cả tâm huyết, kết hợp giữa sự sang trọng, vẻ đẹp và nét tinh tế cho mọi dịp.</p>
+                <a class="hero-collection-label" href="#collection">Bộ sưu tập</a>
             </div>
             <a class="scroll-cue" href="#categories" aria-label="Xem danh mục">
                 <span>Khám phá</span><i class="bi bi-arrow-down" aria-hidden="true"></i>
@@ -84,51 +93,52 @@
 
             <div class="category-grid">
                 <a class="category-card category-card-large" href="#products">
-                    <!-- <img src="https://images.unsplash.com/photo-1744472457504-f99a96ecbd3e?auto=format&fit=crop&w=1200&q=85"
-                        alt="Vòng tay vàng thanh lịch trên cổ tay"> -->
-                    <img src="./images/quang-product.jpg"
-                        alt="Vòng tay vàng thanh lịch trên cổ tay">
+                    <img src="./images/Ảnh trang chủ/vong tay.jpg"
+                        alt="Vòng tay hạt vàng và đá sáng trên tay người mẫu">
                     <span class="category-label">Vàng <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span>
                 </a>
                 <a class="category-card" href="#products">
-                    <img src="https://images.unsplash.com/photo-1595017211936-e9c28707b186?auto=format&fit=crop&w=1000&q=85"
-                        alt="Vòng tay bạc trên nền tối">
+                    <img src="./images/Ảnh trang chủ/vong co .jpg"
+                        alt="Dây chuyền bạc mặt đá trên cổ người mẫu">
                     <span class="category-label">Bạc 925 <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span>
                 </a>
                 <a class="category-card" href="#products">
-                    <img src="https://images.unsplash.com/photo-1766560360636-69204af3c947?auto=format&fit=crop&w=1000&q=85"
-                        alt="Những chiếc vòng tay hạt nhiều màu thủ công">
+                    <img src="./images/Ảnh trang chủ/Ảnh nền .jpg"
+                        alt="Bộ sưu tập vòng tay đá xanh trên tay người mẫu">
                     <span class="category-label">Đá & hạt <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span>
                 </a>
             </div>
         </section>
 
-        <section class="product-section section-shell" id="products" aria-labelledby="product-title">
-            <div class="section-heading product-heading">
-                <div>
-                    <p class="eyebrow dark">Curated for you</p>
-                    <h2 id="product-title">Sản phẩm nổi bật</h2>
-                </div>
-                <div class="product-filters" aria-label="Lọc sản phẩm">
-                    <a class="active" href="#products">Tất cả</a>
-                    <a href="#products">Bán chạy</a>
-                    <a href="#products">Mới nhất</a>
-                </div>
+        <section class="product-section" id="products" aria-labelledby="product-title">
+            <div class="product-title-band">
+                <p class="product-kicker">BỘ SƯU TẬP</p>
+                <h2 id="product-title">Các mẫu nổi bật</h2>
             </div>
-            <div class="product-grid">
+            <fieldset class="product-catalog">
+                <legend class="product-catalog-legend">Chọn danh mục sản phẩm</legend>
+                <input class="product-tab-input" type="radio" name="featured-category" id="featured-necklaces">
+                <input class="product-tab-input" type="radio" name="featured-category" id="featured-rings" checked>
+                <input class="product-tab-input" type="radio" name="featured-category" id="featured-earrings">
+                <div class="product-filters">
+                    <label for="featured-necklaces">Vòng cổ</label>
+                    <label for="featured-rings">Nhẫn</label>
+                    <label for="featured-earrings">Bông tai</label>
+                </div>
+                <div class="product-panels">
+                    <div class="product-grid necklace-products">
                 <article class="product-card">
                     <div class="product-image">
                         <span class="badge">Mới</span>
-                        <button class="wishlist" type="button" aria-label="Thêm vòng tay Nguyệt Quang vào yêu thích"
-                            title="Yêu thích"><i class="bi bi-heart" aria-hidden="true"></i></button>
-                        <a class="product-link" href="#product-1" aria-label="Xem vòng tay Nguyệt Quang">
-                            <img src="https://images.unsplash.com/photo-1744189178734-0f8dee037c59?auto=format&fit=crop&w=900&q=85"
-                                alt="Vòng tay Nguyệt Quang kết từ hạt sáng màu">
+
+                        <a class="product-link" href="mailto:ketanyen@gmail.com?subject=Tu%20van%20V%C3%B2ng%20tay%20Nguy%E1%BB%87t%20Quang" aria-label="Xem vòng tay Nguyệt Quang">
+                            <img src="./images/Ảnh vòng vổ/co 1.jpg"
+                                alt="Mặt dây chuyền bạc hình trăng khuyết đính đá xanh và ngôi sao">
                         </a>
                     </div>
                     <div class="product-info">
                         <div>
-                            <h3><a href="#product-1">Vòng tay Nguyệt Quang</a></h3>
+                            <h3><a href="mailto:ketanyen@gmail.com?subject=Tu%20van%20V%C3%B2ng%20tay%20Nguy%E1%BB%87t%20Quang">Vòng tay Nguyệt Quang</a></h3>
                             <p>Đá tự nhiên / Handmade</p>
                         </div>
                         <span class="price">690.000đ</span>
@@ -138,16 +148,15 @@
 
                 <article class="product-card">
                     <div class="product-image">
-                        <button class="wishlist" type="button" aria-label="Thêm vòng tay Silver Line vào yêu thích"
-                            title="Yêu thích"><i class="bi bi-heart" aria-hidden="true"></i></button>
-                        <a class="product-link" href="#product-2" aria-label="Xem vòng tay Silver Line">
-                            <img src="https://images.unsplash.com/photo-1581522723372-e1a239e7ed2d?auto=format&fit=crop&w=900&q=85"
-                                alt="Vòng tay Silver Line bằng bạc trên nền sáng">
+
+                        <a class="product-link" href="mailto:ketanyen@gmail.com?subject=Tu%20van%20V%C3%B2ng%20tay%20Silver%20Line" aria-label="Xem vòng tay Silver Line">
+                            <img src="./images/Ảnh vòng vổ/co 2.jpg"
+                                alt="Dây chuyền bạc hình trăng khuyết và ngôi sao trên nền hồng">
                         </a>
                     </div>
                     <div class="product-info">
                         <div>
-                            <h3><a href="#product-2">Vòng tay Silver Line</a></h3>
+                            <h3><a href="mailto:ketanyen@gmail.com?subject=Tu%20van%20V%C3%B2ng%20tay%20Silver%20Line">Vòng tay Silver Line</a></h3>
                             <p>Bạc 925 / 2 kích thước</p>
                         </div>
                         <span class="price">1.190.000đ</span>
@@ -158,16 +167,15 @@
                 <article class="product-card">
                     <div class="product-image">
                         <span class="badge badge-dark">Bán chạy</span>
-                        <button class="wishlist" type="button" aria-label="Thêm vòng tay Lucky Clover vào yêu thích"
-                            title="Yêu thích"><i class="bi bi-heart" aria-hidden="true"></i></button>
-                        <a class="product-link" href="#product-3" aria-label="Xem vòng tay Lucky Clover">
-                            <img src="https://images.unsplash.com/photo-1770907759900-04bffc7aaec9?auto=format&fit=crop&w=900&q=85"
-                                alt="Vòng tay Lucky Clover với charm cỏ bốn lá đen">
+
+                        <a class="product-link" href="mailto:ketanyen@gmail.com?subject=Tu%20van%20V%C3%B2ng%20tay%20Lucky%20Clover" aria-label="Xem vòng tay Lucky Clover">
+                            <img src="./images/Ảnh vòng vổ/co 3.jpg"
+                                alt="Dây chuyền mặt cỏ bốn lá trên cổ người mẫu">
                         </a>
                     </div>
                     <div class="product-info">
                         <div>
-                            <h3><a href="#product-3">Vòng tay Lucky Clover</a></h3>
+                            <h3><a href="mailto:ketanyen@gmail.com?subject=Tu%20van%20V%C3%B2ng%20tay%20Lucky%20Clover">Vòng tay Lucky Clover</a></h3>
                             <p>Charm men đen / Mạ vàng 18K</p>
                         </div>
                         <span class="price">1.490.000đ</span>
@@ -177,32 +185,133 @@
 
                 <article class="product-card">
                     <div class="product-image">
-                        <button class="wishlist" type="button" aria-label="Thêm vòng tay Dragon Scale vào yêu thích"
-                            title="Yêu thích"><i class="bi bi-heart" aria-hidden="true"></i></button>
-                        <a class="product-link" href="#product-4" aria-label="Xem vòng tay Dragon Scale">
-                            <img src="https://images.unsplash.com/photo-1681091639096-a7b2eb1d4990?auto=format&fit=crop&w=900&q=85"
-                                alt="Vòng tay Dragon Scale chạm khắc tinh xảo">
+
+                        <a class="product-link" href="mailto:ketanyen@gmail.com?subject=Tu%20van%20V%C3%B2ng%20tay%20Dragon%20Scale" aria-label="Xem vòng tay Dragon Scale">
+                            <img src="./images/Ảnh vòng vổ/co 4.jpg"
+                                alt="Dây chuyền vàng mặt trái tim trên nền tối">
                         </a>
                     </div>
                     <div class="product-info">
                         <div>
-                            <h3><a href="#product-4">Vòng tay Dragon Scale</a></h3>
+                            <h3><a href="mailto:ketanyen@gmail.com?subject=Tu%20van%20V%C3%B2ng%20tay%20Dragon%20Scale">Vòng tay Dragon Scale</a></h3>
                             <p>Bạc cổ / Unisex</p>
                         </div>
                         <span class="price">1.890.000đ</span>
                         <button class="add-to-cart" type="button" data-add-to-cart="dragon-scale">Thêm vào giỏ <i class="bi bi-bag-plus" aria-hidden="true"></i></button>
                     </div>
                 </article>
-            </div>
+                    </div>
+                    <div class="product-grid ring-products">
+                        <article class="product-card">
+                            <div class="product-image">
+                                <a class="product-link" href="mailto:ketanyen@gmail.com?subject=Tu%20van%20nhan%20doi%20vuong%20mien" aria-label="Hỏi mua nhẫn đôi vương miện">
+                                    <img src="./images/Ảnh nhẫn/nhan 1.jpg" alt="Nhẫn đôi bạc kiểu vương miện trên tay người mẫu">
+                                </a>
+                            </div>
+                            <div class="product-info">
+                                <div><h3>Nhẫn đôi vương miện</h3></div>
+                                <span class="price">1.250.000đ</span>
+                                <button class="add-to-cart" type="button" data-add-to-cart="nhan-doi-vuong-mien">Thêm vào giỏ <i class="bi bi-bag-plus" aria-hidden="true"></i></button>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <div class="product-image">
+                                <a class="product-link" href="mailto:ketanyen@gmail.com?subject=Tu%20van%20nhan%20bac%20dinh%20da" aria-label="Hỏi mua nhẫn bạc đính đá">
+                                    <img src="./images/Ảnh nhẫn/nhan 2.jpg" alt="Nhẫn bạc đính đá chủ trên bục trưng bày">
+                                </a>
+                            </div>
+                            <div class="product-info">
+                                <div><h3>Nhẫn bạc đính đá</h3></div>
+                                <span class="price">2.200.000đ</span>
+                                <button class="add-to-cart" type="button" data-add-to-cart="nhan-bac-dinh-da">Thêm vào giỏ <i class="bi bi-bag-plus" aria-hidden="true"></i></button>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <div class="product-image">
+                                <a class="product-link" href="mailto:ketanyen@gmail.com?subject=Tu%20van%20cap%20nhan%20bac%20hoa%20tiet" aria-label="Hỏi mua cặp nhẫn bạc họa tiết">
+                                    <img src="./images/Ảnh nhẫn/nhan 3.jpg" alt="Cặp nhẫn bạc họa tiết khắc nổi trên nền xanh nhạt">
+                                </a>
+                            </div>
+                            <div class="product-info">
+                                <div><h3>Cặp nhẫn bạc họa tiết</h3></div>
+                                <span class="price">1.600.000đ</span>
+                                <button class="add-to-cart" type="button" data-add-to-cart="cap-nhan-hoa-tiet">Thêm vào giỏ <i class="bi bi-bag-plus" aria-hidden="true"></i></button>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <div class="product-image">
+                                <a class="product-link" href="mailto:ketanyen@gmail.com?subject=Tu%20van%20nhan%20bac%20cham%20khac" aria-label="Hỏi mua nhẫn bạc chạm khắc">
+                                    <img src="./images/Ảnh nhẫn/nhan 4.jpg" alt="Cặp nhẫn bạc chạm khắc họa tiết ngôi sao trên nền be">
+                                </a>
+                            </div>
+                            <div class="product-info">
+                                <div><h3>Nhẫn bạc chạm khắc</h3></div>
+                                <span class="price">1.750.000đ</span>
+                                <button class="add-to-cart" type="button" data-add-to-cart="nhan-bac-cham-khac">Thêm vào giỏ <i class="bi bi-bag-plus" aria-hidden="true"></i></button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="product-grid earring-products">
+                        <article class="product-card">
+                            <div class="product-image">
+                                <a class="product-link" href="mailto:ketanyen@gmail.com?subject=Tu%20van%20bong%20tai%20hoa%20ngoc%20trai" aria-label="Hỏi mua bông tai hoa ngọc trai">
+                                    <img src="./images/Ảnh bông tai/bông 1.jpg" alt="Bông tai hoa trắng và ngọc trai trên hộp nhung hồng">
+                                </a>
+                            </div>
+                            <div class="product-info">
+                                <div><h3>Bông tai hoa ngọc trai</h3></div>
+                                <span class="price">1.350.000đ</span>
+                                <button class="add-to-cart" type="button" data-add-to-cart="bong-tai-hoa-ngoc-trai">Thêm vào giỏ <i class="bi bi-bag-plus" aria-hidden="true"></i></button>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <div class="product-image">
+                                <a class="product-link" href="mailto:ketanyen@gmail.com?subject=Tu%20van%20bong%20tai%20hoa%20bac%20dang%20tha" aria-label="Hỏi mua bông tai hoa bạc dáng thả">
+                                    <img src="./images/Ảnh bông tai/bông 2.jpg" alt="Bông tai bạc hình hoa dáng thả trên nền hồng nhạt">
+                                </a>
+                            </div>
+                            <div class="product-info">
+                                <div><h3>Bông tai hoa bạc dáng thả</h3></div>
+                                <span class="price">1.250.000đ</span>
+                                <button class="add-to-cart" type="button" data-add-to-cart="bong-tai-hoa-bac-dang-tha">Thêm vào giỏ <i class="bi bi-bag-plus" aria-hidden="true"></i></button>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <div class="product-image">
+                                <a class="product-link" href="mailto:ketanyen@gmail.com?subject=Tu%20van%20bong%20tai%20no%20bac" aria-label="Hỏi mua bông tai nơ bạc">
+                                    <img src="./images/Ảnh bông tai/bông 3.jpg" alt="Bông tai bạc hình nơ và chuông nhỏ trên nền hồng">
+                                </a>
+                            </div>
+                            <div class="product-info">
+                                <div><h3>Bông tai nơ bạc</h3></div>
+                                <span class="price">1.100.000đ</span>
+                                <button class="add-to-cart" type="button" data-add-to-cart="bong-tai-no-bac">Thêm vào giỏ <i class="bi bi-bag-plus" aria-hidden="true"></i></button>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <div class="product-image">
+                                <a class="product-link" href="mailto:ketanyen@gmail.com?subject=Tu%20van%20bong%20tai%20hoa%20tuyet%20dinh%20da" aria-label="Hỏi mua bông tai hoa tuyết đính đá">
+                                    <img src="./images/Ảnh bông tai/bông 4.jpg" alt="Bông tai bạc hình hoa tuyết đính đá trên hộp nâu">
+                                </a>
+                            </div>
+                            <div class="product-info">
+                                <div><h3>Bông tai hoa tuyết đính đá</h3></div>
+                                <span class="price">1.800.000đ</span>
+                                <button class="add-to-cart" type="button" data-add-to-cart="bong-tai-hoa-tuyet-dinh-da">Thêm vào giỏ <i class="bi bi-bag-plus" aria-hidden="true"></i></button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </fieldset>
         </section>
 
         <section class="editorial" id="collection" aria-labelledby="editorial-title">
             <div class="editorial-image">
-                <img src="https://images.unsplash.com/photo-1659468550884-a46da27eff8a?auto=format&fit=crop&w=1400&q=85"
-                    alt="Vòng tay tinh giản trên cổ tay người mẫu trong bộ sưu tập Dấu Ấn">
+                <img src="./images/Ảnh trang chủ/Vong dep.jpg"
+                    alt="Dây chuyền mặt hoa hồng trên nền hồng pastel">
             </div>
             <div class="editorial-content">
-                <p class="eyebrow dark">The journal · Vol. 04</p>
+                <p class="eyebrow dark" id="journal">The journal · Vol. 04</p>
                 <h2 id="editorial-title">MỖI VÒNG TAY,<br>MỘT DẤU ẤN.</h2>
                 <p>Từ đường nét tối giản đến từng viên đá được chọn bằng tay, mỗi thiết kế NOVA được tạo ra để lưu giữ
                     một câu chuyện riêng.</p>
@@ -211,7 +320,7 @@
             </div>
         </section>
 
-        <section class="benefits section-shell" aria-label="Quyền lợi mua sắm">
+        <section class="benefits section-shell" id="return-policy" aria-label="Chính sách đổi trả và quyền lợi mua sắm">
             <div class="benefit-item">
                 <i class="bi bi-box-seam" aria-hidden="true"></i>
                 <div>
@@ -235,101 +344,89 @@
             </div>
         </section>
 
-        <section class="newsletter" id="newsletter" aria-labelledby="newsletter-title">
-            <p class="eyebrow">NOVA Notes</p>
-            <h2 id="newsletter-title">Một chút lấp lánh, gửi riêng cho bạn.</h2>
-            <p>Đăng ký để nhận tin về thiết kế mới và ưu đãi sớm nhất.</p>
-            <form class="newsletter-form" action="#" method="post">
-                <label class="sr-only" for="email">Email của bạn</label>
-                <input id="email" name="email" type="email" placeholder="Email của bạn" required>
-                <button type="submit" aria-label="Đăng ký nhận tin" title="Đăng ký"><i class="bi bi-arrow-right"
-                        aria-hidden="true"></i></button>
-            </form>
+        <section class="partners-section" id="newsletter" aria-labelledby="partners-title">
+            <div class="partners-shell">
+                <h2 id="partners-title">&#272;&#7889;i t&#225;c ph&#226;n ph&#7889;i</h2>
+                <span class="partners-title-rule" aria-hidden="true"></span>
+                <p class="partners-intro">Kết An Yên luôn chào đón các đối tác phân phối cùng hợp tác, phát triển và lan tỏa những sản phẩm trang sức thời trang nữ tinh tế, chất lượng đến khách hàng trên toàn quốc.</p>
+
+                <div class="partner-grid">
+                    <article class="partner-card">
+                        <p>VGEMS là thương hiệu chuyên sản xuất trang sức bạc cao cấp và phân phối đá quý tổng hợp. Thương hiệu chú trọng sự tinh xảo trong chế tác, sáng tạo trong thiết kế và chất lượng sản phẩm.</p>
+                        <h3>VGEMS</h3>
+                        <div class="partner-logo partner-logo-vgems" aria-label="VGEMS">
+                            <strong>VGEMS</strong>
+                            <span>ĐÁ QUÝ · BẠC · TRANG SỨC</span>
+                        </div>
+                    </article>
+                    <article class="partner-card">
+                        <p>AHOA chuyên gia công và phân phối trang sức vàng 18K, 24K. Với kinh nghiệm lâu năm trong ngành kim hoàn, thương hiệu luôn đề cao chất lượng chế tác, uy tín và sự tinh tế trong từng sản phẩm.</p>
+                        <h3>AHOA</h3>
+                        <div class="partner-logo partner-logo-aho" aria-label="AHOA">
+                            <span class="partner-mark" aria-hidden="true"></span>
+                            <strong>AHOA</strong>
+                        </div>
+                    </article>
+                    <article class="partner-card">
+                        <p>UHA là thương hiệu trang sức và phụ kiện với danh mục sản phẩm đa dạng dành cho cả nam và nữ. Hướng đến sự trẻ trung, hiện đại, cập nhật xu hướng và mang đến nhiều lựa chọn thể hiện phong cách.</p>
+                        <h3>UHA</h3>
+                        <div class="partner-logo partner-logo-uha" aria-label="UHA Jewels and Accessories">
+                            <strong>UHA</strong>
+                            <span>JEWELS &amp; ACCESSORIES</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </section>
     </main>
 
     <footer class="site-footer">
         <div class="footer-main">
             <div class="footer-brand">
-                <a class="brand brand-footer" href="#">NŌVA</a>
-                <p>Meaningful bracelets,<br>made by hand.</p>
+                <div class="footer-brand-heading">
+                    <a href="index.html" aria-label="Kết An Yên - Trang chủ">
+                        <img src="./images/logo.png" alt="Logo Kết An Yên">
+                    </a>
+                    <h2>Kết An Yên</h2>
+                </div>
+                <p>Kết An Yên mang đến những thiết kế trang sức thời trang nữ tinh tế, thanh lịch và hiện đại. Với các sản phẩm vòng tay, vòng cổ, nhẫn và bông tai, chúng tôi mong muốn giúp mỗi cô gái tự tin thể hiện phong cách riêng và tỏa sáng trong mọi khoảnh khắc.</p>
             </div>
-            <div class="footer-column">
-                <h2>Mua sắm</h2>
-                <a href="#products">Hàng mới</a>
-                <a href="#products">Vòng tay vàng</a>
-                <a href="#products">Vòng tay bạc</a>
-                <a href="#products">Vòng tay đá</a>
-            </div>
-            <div class="footer-column">
-                <h2>Hỗ trợ</h2>
-                <a href="#help">Liên hệ</a>
-                <a href="#help">Giao hàng & đổi trả</a>
-                <a href="#help">Hướng dẫn đo cổ tay</a>
-                <a href="#help">Câu hỏi thường gặp</a>
-            </div>
-            <div class="footer-column">
-                <h2>Kết nối</h2>
-                <a href="#instagram">Instagram</a>
-                <a href="#facebook">Facebook</a>
-                <a href="#pinterest">Pinterest</a>
-            </div>
-        </div>
-        <div class="footer-extra">
-            <section class="footer-column" id="contact">
-                <h2>Contact</h2>
-                <p>Phone: [Update phone number]</p>
-                <p>Email: [Update email address]</p>
-                <p>Hours: Mon-Sat, 09:00-18:00</p>
+            <nav class="footer-column" aria-label="Liên kết">
+                <h2>Our Link</h2>
+                <a href="#collection">Về chúng tôi</a>
+                <a href="#collection">Bộ sưu tập</a>
+                <a href="#contact">FAQ</a>
+                <a href="#collection">Blog</a>
+            </nav>
+            <section class="footer-column footer-contact" id="contact">
+                <h2>Liên hệ</h2>
+                <p>Số điện thoại</p>
+                <a href="tel:+84385377855">0385377855</a>
+                <p>Email:</p>
+                <a href="mailto:ketanyen@gmail.com">ketanyen@gmail.com</a>
             </section>
-            <section class="footer-column">
-                <h2>Partnerships</h2>
-                <span>Jewelry workshops and makers</span>
-                <span>Gemstone and material suppliers</span>
-                <span>Shipping and delivery partners</span>
-                <span>Events and corporate gifting</span>
-            </section>
+            <div class="footer-column footer-social">
+                <h2>Mạng xã hội</h2>
+                <a class="footer-social-link" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="Kết An Yên trên TikTok" title="TikTok">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.9 2.9 0 1 1-2.9-2.9c.22 0 .44.02.65.07V9.32a6.4 6.4 0 1 0 5.8 6.36V9.01a8.2 8.2 0 0 0 4.79 1.55V7.11a4.85 4.85 0 0 1-1.12-.42Z" />
+                    </svg>
+                    <span>TikTok</span>
+                </a>
+            </div>
         </div>
         <div class="footer-bottom">
-            <p>© 2026 NŌVA Studio. All rights reserved.</p>
-            <div><a href="#privacy">Quyền riêng tư</a><a href="#terms">Điều khoản</a></div>
+            <p>Pixel Jewelry. All Rights Reserved.</p>
         </div>
+        <a class="back-to-top" href="#top" aria-label="Lên đầu trang" title="Lên đầu trang">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="m6 13 6-6 6 6M6 20l6-6 6 6" />
+            </svg>
+        </a>
     </footer>
-    <nav class="social-float" aria-label="Quick contact">
-        <a class="social-float-link messenger" href="https://m.me/your-page-name" target="_blank" rel="noopener noreferrer" aria-label="Message us on Messenger" title="Messenger">
-            <i class="bi bi-messenger" aria-hidden="true"></i><span>Messenger</span>
-        </a>
-        <a class="social-float-link zalo" href="https://zalo.me/your-phone-number" target="_blank" rel="noopener noreferrer" aria-label="Contact us on Zalo" title="Zalo">
-            <strong class="zalo-mark" aria-hidden="true">Zalo</strong><span>Zalo</span>
-        </a>
-    </nav>
-    <script>
-        document.querySelectorAll('.menu-dropdown a').forEach((link) => {
-            link.addEventListener('click', () => {
-                link.closest('.site-menu').removeAttribute('open');
-            });
-        });
 
-        const header = document.querySelector('.site-header');
-        const siteMenu = document.querySelector('.site-menu');
 
-        document.addEventListener('click', (event) => {
-            if (!siteMenu.contains(event.target)) siteMenu.removeAttribute('open');
-        });
-        document.addEventListener('keydown', (event) => {
-            if (event.key === 'Escape') {
-                siteMenu.removeAttribute('open');
-                siteMenu.querySelector('summary').focus();
-            }
-        });
-
-        const updateStickyHeader = () => {
-            header.classList.toggle('is-scrolled', window.scrollY > 8);
-        };
-        updateStickyHeader();
-        window.addEventListener('scroll', updateStickyHeader, { passive: true });
-    </script>
-    <script src="cart.js"></script>
+    <script src="cart.js" defer></script>
 </body>
 
 </html>
