@@ -30,7 +30,27 @@
         'bong-tai-hoa-ngoc-trai': 1350000,
         'bong-tai-hoa-bac-dang-tha': 1250000,
         'bong-tai-no-bac': 1100000,
-        'bong-tai-hoa-tuyet-dinh-da': 1800000
+        'bong-tai-hoa-tuyet-dinh-da': 1800000,
+        'vong-co-moi-01': 690000,
+        'vong-co-moi-02': 1150000,
+        'vong-co-moi-03': 1390000,
+        'vong-co-moi-04': 1290000,
+        'vong-co-moi-05': 850000,
+        'vong-co-moi-06': 620000,
+        'vong-co-moi-07': 1450000,
+        'vong-co-moi-08': 1200000,
+        'vong-co-moi-09': 790000,
+        'vong-co-moi-10': 1050000,
+        'vong-co-moi-11': 890000,
+        'vong-co-moi-12': 1350000,
+        'vong-co-moi-13': 750000,
+        'vong-co-moi-14': 1600000,
+        'vong-co-moi-15': 990000,
+        'vong-co-moi-16': 1250000,
+        'vong-co-moi-17': 1490000,
+        'vong-co-moi-18': 1550000,
+        'vong-co-moi-19': 1100000,
+        'vong-co-moi-20': 950000
     };
 
     const applyCurrentPrices = (cart) => {

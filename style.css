@@ -2970,3 +2970,11 @@ body {
 .ring-collection-page .product-image img {
   object-fit: contain;
 }
+
+.necklace-collection-page .product-image {
+  background: #fff;
+}
+
+.necklace-collection-page .product-image img {
+  object-fit: contain;
+}
