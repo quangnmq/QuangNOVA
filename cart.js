@@ -1,11 +1,32 @@
 (() => {
     const storageKey = 'ket-an-yen-cart-v2';
+    const freeShippingThreshold = 800000;
     let memoryCart = {};
     const currentPrices = {
         'nhan-doi-vuong-mien': 1250000,
         'nhan-bac-dinh-da': 2200000,
         'cap-nhan-hoa-tiet': 1600000,
         'nhan-bac-cham-khac': 1750000,
+        'nhan-moi-01': 2250000,
+        'nhan-moi-02': 2350000,
+        'nhan-moi-03': 1850000,
+        'nhan-moi-04': 2490000,
+        'nhan-moi-05': 1650000,
+        'nhan-moi-06': 2100000,
+        'nhan-moi-07': 1950000,
+        'nhan-moi-08': 1850000,
+        'nhan-moi-09': 2450000,
+        'nhan-moi-10': 1750000,
+        'nhan-moi-11': 1790000,
+        'nhan-moi-12': 1250000,
+        'nhan-moi-13': 1350000,
+        'nhan-moi-14': 2200000,
+        'nhan-moi-15': 1650000,
+        'nhan-moi-16': 1450000,
+        'nhan-moi-17': 2490000,
+        'nhan-moi-18': 1550000,
+        'nhan-moi-19': 1750000,
+        'nhan-moi-20': 1890000,
         'bong-tai-hoa-ngoc-trai': 1350000,
         'bong-tai-hoa-bac-dang-tha': 1250000,
         'bong-tai-no-bac': 1100000,
@@ -156,8 +177,13 @@
         const subtotalText = hasUnpricedItems
             ? (subtotal ? `${formatPrice(subtotal)}*` : 'Chờ xác nhận giá')
             : formatPrice(subtotal);
+        const isShippingFree = !hasUnpricedItems && subtotal >= freeShippingThreshold;
+        const shippingText = isShippingFree ? 'Miễn phí' : 'Chờ xác nhận';
+        const totalText = isShippingFree ? formatPrice(subtotal) : 'Chờ xác nhận';
         if (subtotalElement) subtotalElement.textContent = subtotalText;
-        if (totalElement) totalElement.textContent = subtotalText;
+        if (totalElement) totalElement.textContent = totalText;
+        const shippingElement = document.querySelector('[data-cart-shipping]');
+        if (shippingElement) shippingElement.textContent = shippingText;
         const priceNote = document.querySelector('[data-cart-price-note]');
         if (priceNote) priceNote.hidden = !hasUnpricedItems;
 
@@ -168,7 +194,10 @@
             });
             const subtotalLabel = hasUnpricedItems ? 'Tạm tính các sản phẩm đã có giá' : 'Tạm tính';
             const subtotalValue = hasUnpricedItems && subtotal === 0 ? 'Chờ xác nhận giá' : formatPrice(subtotal);
-            const body = `${orderLines.join('\n')}\n\n${subtotalLabel}: ${subtotalValue}\nVui lòng xác nhận phí giao hàng và cách thanh toán.`;
+            const shippingOrderLine = isShippingFree
+                ? 'Giao hàng: Miễn phí (đơn từ 800.000đ)'
+                : 'Giao hàng: Vui lòng xác nhận';
+            const body = `${orderLines.join('\n')}\n\n${subtotalLabel}: ${subtotalValue}\n${shippingOrderLine}\nTổng cộng: ${totalText}\nVui lòng xác nhận cách thanh toán.`;
             checkoutLink.href = `mailto:ketanyen@gmail.com?subject=${encodeURIComponent('Đặt hàng Kết An Yên')}&body=${encodeURIComponent(body)}`;
         }
     };
