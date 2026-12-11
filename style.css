@@ -1337,6 +1337,17 @@ section[id] {
   background: #fff;
 }
 
+.footer-social {
+  display: grid;
+  grid-template-columns: repeat(2, 38px);
+  align-content: start;
+  gap: 12px;
+}
+
+.footer-social h2 {
+  grid-column: 1 / -1;
+}
+
 .footer-social-link svg {
   width: 22px;
   height: 22px;
@@ -2977,4 +2988,58 @@ body {
 
 .necklace-collection-page .product-image img {
   object-fit: contain;
+}
+
+.about-page-main {
+  padding-bottom: clamp(2rem, 5vw, 5rem);
+}
+
+.about-banner {
+  width: min(var(--page-content-width), calc(100% - var(--page-gutter) - var(--page-gutter)));
+  margin: clamp(1.25rem, 3vw, 3rem) auto 0;
+}
+
+.about-banner img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.about-story {
+  width: min(70rem, 100%);
+  margin: clamp(2.5rem, 6vw, 5rem) auto 0;
+  padding-inline: var(--page-gutter);
+  text-align: center;
+}
+
+.about-story h1 {
+  margin: 0 auto 1.25rem;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.about-story > p:not(.eyebrow) {
+  max-width: 55rem;
+  margin: 0 auto 1.75rem;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  line-height: 1.8;
+}
+
+.about-story .button {
+  display: flex;
+  margin-inline: auto;
+}
+
+@media (max-width: 620px) {
+  .about-banner {
+    width: calc(100% - 2rem);
+  }
+
+  .about-story {
+    padding-inline: 1.25rem;
+  }
 }
