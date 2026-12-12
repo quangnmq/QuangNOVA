@@ -144,6 +144,44 @@
       link.addEventListener('click', () => link.closest('.site-menu').removeAttribute('open'));
     });
   </script>
+  <script>
+    (() => {
+      const aboutImages = document.querySelectorAll('.about-story-image, .about-offering-image, .about-values-image');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let frameRequested = false;
+
+      if (prefersReducedMotion || aboutImages.length === 0) return;
+
+      const updateImageMotion = () => {
+        frameRequested = false;
+        const viewportHeight = window.innerHeight;
+        const horizontalTravel = window.innerWidth <= 760 ? 24 : 48;
+        const verticalTravel = window.innerWidth <= 760 ? 26 : 48;
+
+        aboutImages.forEach((image) => {
+          const bounds = image.getBoundingClientRect();
+          const distanceFromCenter = bounds.top + bounds.height / 2 - viewportHeight / 2;
+          const travelRange = (viewportHeight + bounds.height) / 2;
+          const progress = Math.max(-1, Math.min(1, distanceFromCenter / travelRange));
+          const direction = image.classList.contains('about-offering-image') ? -1 : 1;
+          const horizontalOffset = direction * progress * horizontalTravel;
+          const verticalOffset = progress * verticalTravel;
+
+          image.style.transform = `translate3d(${horizontalOffset}px, ${verticalOffset}px, 0)`;
+        });
+      };
+
+      const requestImageMotionUpdate = () => {
+        if (frameRequested) return;
+        frameRequested = true;
+        window.requestAnimationFrame(updateImageMotion);
+      };
+
+      window.addEventListener('scroll', requestImageMotionUpdate, { passive: true });
+      window.addEventListener('resize', requestImageMotionUpdate);
+      updateImageMotion();
+    })();
+  </script>
   <script src="cart.js" defer></script>
 </body>
 </html>

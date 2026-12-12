@@ -3131,6 +3131,12 @@ body {
   height: auto;
 }
 
+.about-story-image,
+.about-offering-image,
+.about-values-image {
+  will-change: transform;
+}
+
 @media (max-width: 760px) {
   .about-banner {
     width: calc(100% - 2rem);
@@ -3167,5 +3173,13 @@ body {
   .about-values-image {
     max-width: 24rem;
     margin-inline: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-story-image,
+  .about-offering-image,
+  .about-values-image {
+    will-change: auto;
   }
 }
