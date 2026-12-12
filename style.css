@@ -1339,6 +1339,16 @@ section[id] {
   background: #fff;
 }
 
+.footer-social-link:hover {
+  color: var(--accent-dark) !important;
+  transform: translateY(-2px);
+}
+
+.footer-social-link:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
 .footer-social {
   display: grid;
   grid-template-columns: repeat(2, 38px);
