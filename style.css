@@ -1080,8 +1080,9 @@ section[id] {
 
 .site-footer {
   position: relative;
-  color: #fff;
-  background: #050505;
+  color: var(--ink);
+  background: var(--paper);
+  border-top: 1px solid var(--line);
 }
 
 .footer-main {
@@ -1108,7 +1109,7 @@ section[id] {
 }
 
 .footer-brand-heading h2 {
-  color: #fff;
+  color: var(--ink);
   font-family: "Manrope", sans-serif;
   font-size: clamp(1.5rem, 2vw, 1.75rem);
   line-height: 1.15;
@@ -1118,7 +1119,7 @@ section[id] {
 
 .footer-brand p {
   max-width: 32rem;
-  color: #f4f4f4;
+  color: var(--muted);
   font-family: "Manrope", sans-serif;
   font-size: 15px;
   line-height: 1.65;
@@ -1133,7 +1134,7 @@ section[id] {
 
 .footer-column h2 {
   margin: 3px 0 14px;
-  color: #fff;
+  color: var(--ink);
   font-family: "Manrope", sans-serif;
   font-size: 21px;
   line-height: 1.2;
@@ -1143,18 +1144,18 @@ section[id] {
 .footer-column a {
   width: max-content;
   max-width: 100%;
-  color: #f4f4f4;
+  color: var(--ink);
   font-size: 16px;
   line-height: 1.45;
   transition: color 160ms ease;
 }
 
 .footer-column a:hover {
-  color: #d36648;
+  color: #9b4937;
 }
 
 .footer-contact p {
-  color: #f4f4f4;
+  color: var(--muted);
   font-size: 17px;
   line-height: 1.4;
 }
@@ -1169,17 +1170,19 @@ section[id] {
   display: grid;
   place-items: center;
   border-radius: 8px;
-  color: #080808 !important;
-  background: #fff;
+  border: 1px solid var(--line);
+  color: var(--ink) !important;
+  background: var(--white);
 }
 
 .footer-social-link:hover {
-  color: var(--accent-dark) !important;
+  color: var(--ink) !important;
+  background: #efeee8;
   transform: translateY(-2px);
 }
 
 .footer-social-link:focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid #9b4937;
   outline-offset: 3px;
 }
 
@@ -1218,8 +1221,9 @@ section[id] {
   display: flex;
   justify-content: center;
   align-items: center;
-  color: #fff;
-  background: #3b1e15;
+  color: var(--ink);
+  background: var(--paper);
+  border-top: 1px solid var(--line);
   font-size: 17px;
   font-weight: 700;
   text-align: center;
@@ -1236,20 +1240,20 @@ section[id] {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  border: 2px solid #080808;
+  border: 2px solid var(--ink);
   color: #fff;
-  background: #32190f;
+  background: var(--ink);
   transition: transform 160ms ease, background-color 160ms ease;
 }
 
 .back-to-top:hover {
   transform: translateY(-3px);
-  background: #552719;
+  background: #3b1e15;
 }
 
 .back-to-top:focus-visible,
 .footer-social-link:focus-visible {
-  outline: 3px solid #d36648;
+  outline: 3px solid #9b4937;
   outline-offset: 4px;
 }
 
