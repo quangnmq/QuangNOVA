@@ -3508,11 +3508,17 @@ body {
 
 .product-section .product-image {
   height: 190px;
+  border-radius: 14px;
 }
 
 .product-section .product-link {
   width: min(170px, 100%);
   height: 170px;
+  border-radius: 14px;
+}
+
+.product-section .product-image img {
+  border-radius: 14px;
 }
 
 .product-section .product-info {
