@@ -2686,6 +2686,7 @@ body {
   width: min(1440px, calc(100% - clamp(40px, 8vw, 112px)));
   height: clamp(340px, 42vw, 540px);
   min-height: 340px;
+  border-radius: 18px;
 }
 
 .home-video-hero:hover > video {
@@ -2697,6 +2698,7 @@ body {
   height: clamp(280px, 36vw, 480px);
   min-height: 0;
   margin: 12px auto 0;
+  border-radius: 18px;
 }
 
 .collection-video-banner:hover > video {
