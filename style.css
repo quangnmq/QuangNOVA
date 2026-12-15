@@ -2723,6 +2723,16 @@ body {
 
 .about-page-main {
   padding-bottom: clamp(2rem, 5vw, 5rem);
+  font-family: "Dancing Script", cursive;
+}
+
+.about-page-main :is(h1, h2, h3) {
+  font-family: "Dancing Script", cursive;
+  font-weight: 600;
+}
+
+.about-page-main .eyebrow {
+  font-family: "DM Sans", sans-serif;
 }
 
 .about-banner {
@@ -2758,8 +2768,8 @@ body {
 .about-story-copy > p:not(.eyebrow) {
   margin: 0 0 1.25rem;
   color: var(--muted);
-  font-size: clamp(1rem, 1.4vw, 1.2rem);
-  line-height: 1.8;
+  font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+  line-height: 1.7;
 }
 
 .about-story-image {
@@ -2809,8 +2819,8 @@ body {
 
 .about-offering-copy p {
   color: var(--muted);
-  font-size: clamp(1rem, 1.4vw, 1.2rem);
-  line-height: 1.8;
+  font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+  line-height: 1.7;
 }
 
 .about-values {
@@ -2843,8 +2853,8 @@ body {
 
 .about-value p {
   color: var(--muted);
-  font-size: clamp(0.95rem, 1.3vw, 1.1rem);
-  line-height: 1.75;
+  font-size: clamp(1.15rem, 1.6vw, 1.35rem);
+  line-height: 1.65;
 }
 
 .about-values-image {
